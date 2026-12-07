@@ -1,0 +1,8 @@
+BR UTL - versão inicial
+1. Crie um projeto novo no Supabase. Execute schema.sql no SQL Editor uma única vez.
+2. Em Authentication, crie seu usuário administrador. Copie seu UUID e execute a instrução comentada ao final do schema, substituindo o UUID.
+3. Preencha config.js com a URL do projeto e a chave pública publishable/anon. Nunca use service_role.
+4. Publique a pasta em hospedagem estática HTTPS (por exemplo Netlify). Para testar localmente, execute python -m http.server 8000 na pasta e abra http://localhost:8000.
+5. Entre com o administrador e configure WhatsApp com 55, DDD e número. Configure também os redirecionamentos de autenticação do Supabase para o domínio publicado.
+6. Antes de lançar, teste permissões, cadastro, confirmação de e-mail e pedidos. Substitua produtos fictícios. Inclua aviso de privacidade LGPD e avalie necessidade de CPF; dados de cadastro ficam nos metadados privados do usuário no Supabase.
+Limites: estoque é editável e limita o carrinho, mas não é baixado automaticamente; pedidos são enviados pelo cliente no WhatsApp, não persistidos. Não há histórico, cupons, favoritos, upload de fotos ou recuperação de senha nesta versão. Categorias são derivadas dos produtos. Preços de atacado são liberados pelo subtotal de varejo. Frete não calculado. Integração real não testada sem credenciais.
